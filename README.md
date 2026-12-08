@@ -117,7 +117,9 @@ This was compiled from a multi-model research sweep of official pricing/docs pag
 | **Cerebras** | free/trial (5–30 RPM, 1M tokens/day) | No | Ultra-fast brainstorming |
 | **Cohere** | 1,000 calls/mo trial | No | Rewrites, translation |
 | **OpenRouter** | `:free` model variants | No | Model variety in one API |
-| **Mistral La Plateforme** | experiment tier | Usually no | EU provider option |
+| **Mistral La Plateforme** | experiment tier | Usually no | EU provider option | 
+| **[OpenCSG](https://opencsg.com)** | ¥30 TOKEN credits on sign-up + real-name verification, +¥20 for OPC Hackathon (2026/12/3–2027/1/8), +¥20 per referral; 1-month CSGLite (worth ¥39); coupons valid 3 months | No | Many models via one API; users report its deepseek-v4.1-flash-1017 performs notably well — try it and compare |
+
 
 ## 6. Trial credits & student / startup programs
 
