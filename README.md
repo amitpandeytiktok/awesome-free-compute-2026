@@ -124,7 +124,6 @@ This was compiled from a multi-model research sweep of official pricing/docs pag
 ## 6. Trial credits & student / startup programs
 
 | Program | Amount | Validity / eligibility |
-
 |---|---|---|
 | Google Cloud Free Trial | **$300** | 90 days |
 | Oracle Cloud Free Trial | **$300** | 30 days (Always Free continues after) |
